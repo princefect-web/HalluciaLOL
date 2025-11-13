@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Feud Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dropdowns-container">
+        <select id="round-selector" onchange="updateQuestionsDropdown()">
+            <option value="">Select Round</option>
+        </select>
+        <select id="question-selector" onchange="jumpToQuestion()">
+            <option value="">Select Question</option>
+        </select>
+    </div>
+
+    <div class="container">
+        <h1>Family Feud Quiz Game</h1>
+        <h1 id="round-name"></h1>
+        <div id="question">Loading question...</div>
+        <div class="options-grid">
+            <div class="option" onclick="revealOption(1)">
+                <div class="card-front">Option 1</div>
+                <div class="card-back"></div>
+            </div>
+            <div class="option" onclick="revealOption(2)">
+                <div class="card-front">Option 2</div>
+                <div class="card-back"></div>
+            </div>
+            <div class="option" onclick="revealOption(3)">
+                <div class="card-front">Option 3</div>
+                <div class="card-back"></div>
+            </div>
+            <div class="option" onclick="revealOption(4)">
+                <div class="card-front">Option 4</div>
+                <div class="card-back"></div>
+            </div>
+            <div class="option" onclick="revealOption(5)">
+                <div class="card-front">Option 5</div>
+                <div class="card-back"></div>
+            </div>
+            <div class="option" onclick="revealOption(6)">
+                <div class="card-front">Option 6</div>
+                <div class="card-back"></div>
+            </div>
+        </div>
+    
+        <div class="navigation">
+            <button onclick="previousQuestion()">Previous</button>
+            <button onclick="nextQuestion()">Next</button>
+        </div>
+    </div>
+    
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <p>You've completed this question!</p>
+            <button onclick="replay()">Replay</button>
+            <button onclick="nextQuestion()">Next Question</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.4.0/dist/confetti.browser.min.js"></script>
+</body>
+</html>
